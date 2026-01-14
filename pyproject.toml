@@ -1,7 +1,7 @@
 [project]
 authors = [{name = "avcopan", email = "avcopan@gmail.com"}]
 dependencies = []
-name = "pixi-template"
+name = "protostore"
 requires-python = ">= 3.11"
 version = "0.2024.0"
 
@@ -25,7 +25,7 @@ bumpver = { cmd="bumpver" }
 all = { depends-on = ["fmt", "lint", "types", "test"] }
 
 [tool.pixi.pypi-dependencies]
-pixi_template = { path = ".", editable = true }
+protostore = { path = ".", editable = true }
 
 [tool.pixi.dependencies]
 numpy = ">=2.3.5,<3"
@@ -41,6 +41,7 @@ pytest-cov = ">=7.0.0"
 ruff = ">=0.14.7"
 lefthook = ">=2.0.6,<3"
 bumpver = ">=2025.1131,<2026"
+ipykernel = ">=7.1.0,<8"
 
 [tool.pixi.feature.dev.pypi-dependencies]
 ty = "*"
@@ -82,6 +83,6 @@ push = true
 "pyproject.toml" = [
     'version = "{version}"',
 ]
-"src/pixi_template/__init__.py" = [
+"src/protostore/__init__.py" = [
     '__version__ = "{version}"',
 ]

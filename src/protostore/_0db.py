@@ -3,10 +3,11 @@ from sqlmodel import Field, SQLModel, create_engine
 
 class Calculation(SQLModel, table=True):
     id: int | None = Field(default=None, primary_key=True)
-    calctype: str
+    input: str
     method: str
     basis: str
     program: str
+    version: str
 
 
 sqlite_file_name = "database.db"
